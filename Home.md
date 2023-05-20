@@ -14,3 +14,22 @@ Areas of contribution
 * **Parameter Definitions:** Let's make them more descriptive for ease of use. Also, lets add coded examples. There is a function in the package called, "FakeDataGenerator()" that you can use for mock data to demonstrate usage. 
 
 ##### Getting Started 
+https://echarts4r.john-coene.com/articles/chart_types.html
+1. Geo plots: https://echarts4r.john-coene.com/articles/map.html Get the basics done first and then customizations later
+2. Polar plots: https://echarts4r.john-coene.com/articles/chart_types.html#polar
+3. Funnel plots: https://echarts4r.john-coene.com/articles/chart_types.html#funnel
+4. Effects Scatter plots: https://echarts4r.john-coene.com/articles/chart_types.html#effect-scatter
+5. Radial plots: https://echarts4r.john-coene.com/articles/chart_types.html#radial
+6. Sankey: https://echarts4r.john-coene.com/articles/chart_types.html#sankey
+7. Parallel plots: https://echarts4r.john-coene.com/articles/chart_types.html#parallel
+7. Donut plots: https://echarts4r.john-coene.com/articles/chart_types.html#donut
+8. Rosetype: https://echarts4r.john-coene.com/articles/chart_types.html#rosetype
+9. Sunburst: https://echarts4r.john-coene.com/articles/chart_types.html#sunburst
+10. Tree: https://echarts4r.john-coene.com/articles/chart_types.html#tree
+11. Treemap: https://echarts4r.john-coene.com/articles/chart_types.html#treemap
+12. Calendar: https://echarts4r.john-coene.com/articles/chart_types.html#calendar
+13. Gauge: https://echarts4r.john-coene.com/articles/chart_types.html#gauge
+14. Radar: https://echarts4r.john-coene.com/articles/chart_types.html#radar
+15. Word Cloud: https://echarts4r.john-coene.com/articles/chart_types.html#wordcloud
+16. Liquid Fill: https://echarts4r.john-coene.com/articles/chart_types.html#liquifill
+
