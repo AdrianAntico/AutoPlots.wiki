@@ -4,7 +4,7 @@ AutoPlots exists because I'm looking for the easiest way to deliver the best pos
 There is a package manual in the vignette folder, which displays all functions that are exported in AutoPlots. 
 
 # Contribution Guidance
-Contributions are always welcome. Below are some guiding thoughts for helping to contribute. If you can think of more feel free to update this comment. 
+Contributions are always welcome. Below are some guiding thoughts for helping to contribute. If you can think of more feel free to update this comment. The package manual can be found here: https://github.com/AdrianAntico/AutoPlots/blob/main/vignette/AutoPlots_1.0.0.pdf
 
 Areas of contribution
 * **Adding new Plot Types**: https://echarts.apache.org/en/option.html#series Check out this link for new plot ideas
