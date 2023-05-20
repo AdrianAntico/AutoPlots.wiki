@@ -13,7 +13,7 @@ Areas of contribution
 * **Bug fixes:** inevitably there will be bugs and we should strive to have a bug-free package. Bugs can include issues that cause error, design flaws, or anything that leads to poor user experience. 
 * **Parameter Definitions:** Let's make them more descriptive for ease of use. Also, lets add coded examples. There is a function in the package called, "FakeDataGenerator()" that you can use for mock data to demonstrate usage. 
 
-##### Getting Started 
+# Getting Started 
 https://echarts4r.john-coene.com/articles/chart_types.html
 1. Geo plots: https://echarts4r.john-coene.com/articles/map.html Get the basics done first and then customizations later
 2. Polar plots: https://echarts4r.john-coene.com/articles/chart_types.html#polar
