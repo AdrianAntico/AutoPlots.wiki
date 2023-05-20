@@ -1,6 +1,8 @@
 Welcome to the AutoPlots wiki!
 AutoPlots exists because I'm looking for the easiest way to deliver the best possible plots. I hook into echarts4r because it connects to Echarts which is my favorite javascript plotting library. The plots are beautiful, dynamic, and fully customizable. The trick is enabling users to customize in the easiest way possible, which is the goal of this package. 
 
+There is a package manual in the vignette folder, which displays all functions that are exported in AutoPlots. 
+
 # Contribution Guidance
 Contributions are always welcome. Below are some guiding thoughts for helping to contribute. If you can think of more feel free to update this comment. 
 
