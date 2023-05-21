@@ -34,3 +34,96 @@ https://echarts4r.john-coene.com/articles/chart_types.html
 15. Word Cloud: https://echarts4r.john-coene.com/articles/chart_types.html#wordcloud
 16. Liquid Fill: https://echarts4r.john-coene.com/articles/chart_types.html#liquifill
 
+* Stepping through functions
+I encourage users to step through functions to see what operations are occurring. We should make this easy for others to do so.
+
+```
+# Run the below and step through any plotting function to see a step by step version of how it runs. 
+
+# Create data
+dt <- AutoPlots::FakeDataGenerator(N = 10000, Correlation = 0.8, AddDate = TRUE)
+
+# Step Through Function
+library(Rappture)
+library(data.table)
+
+PreAgg = FALSE
+DataReady = FALSE
+PlotEngineType = Engine =  "Echarts" # "Plotly"
+TimeLine = FALSE
+EchartsTheme = "purple-passion"
+GroupVar = NULL# "ARTICLE" # "BRAND" #c("BRAND",'ARTICLE')
+GroupVars = NULL# c("BRAND",'ARTICLE')
+CorrVars = c("CHILLED_Net_Revenue_PerDay","CHILLED_Margin_PerDay","CHILLED_Liters_PerDay","CHILLED_Units_PerDay")
+Method = 'spearman'
+NumLevelsDisplay = 50L
+AggMethod = 'mean'
+NumberBins = 20
+ZeroLineColor = '#ffff'
+ZeroLineWidth = 1.25
+Title = 'Bar Plot'
+SampleSize = 100000
+FillColor = "#0066ff"
+FillColorReverse = "#97ff00"
+BackGroundColor = "#6a6969"
+ChartColor = '#001534'
+GridColor = 'white'
+TextColor = 'white'
+X_Scroll = TRUE
+Y_Scroll = TRUE
+NumLevels_X = 15
+NumLevels_Y = 15
+Debug = FALSE
+Alpha = 0.8
+Smooth = TRUE
+yaxis.fontSize = 14
+xaxis.fontSize = 14
+title.fontSize = 16
+title.fontWeight = "bold" # normal
+title.textShadowColor = '#63aeff'
+title.textShadowBlur = 3
+title.textShadowOffsetY = 1
+title.textShadowOffsetX = -1
+Width = "600px"
+Height = "400px"
+ShowSymbol = FALSE
+Timeline = FALSE
+PlotEngine = "Echarts"
+PlotWidth = "600px"
+PlotHeight = "400px"
+incre = 1
+ColorBackground = BackGroundColor =  "#6a6969"
+ColorChart = ChartColor =       "#001534"
+ColorFill = FillColor =        "#0066ff"
+ColorFillReverse = GridColor =        "white"
+ColorFont = TextColor =        "white"
+FontSize = 14
+xaxis.rotate = 90
+yaxis.rotate = 0
+ContainLabel = TRUE
+
+YVarTrans <- "Identity"
+XVarTrans <- "Identity"
+ZVarTrans <- "Identity"
+aggFunc <- AutoPlots:::SummaryFunction(AggMethod)
+
+FacetRows = 1
+FacetCols = 1
+
+Title.XAxis = NULL
+Title.YAxis = NULL
+
+
+
+# BarPlot
+XVar <-  "Customer"#NULL
+GroupVar <- "Brand"#"ARTICLE"
+YVar <- "Daily Margin"
+ZVar <- NULL
+FacetLevels = sort(unique(dt[["Brand"]]))#Levels1 = NULL#dt[, unique(get(GroupVar))][1:9]
+
+ShowLabels = TRUE
+LabelValues = dt[, list(mean(get(YVar)), .N), by = XVar][order(-V1)][,N]
+
+```
+
