@@ -34,7 +34,7 @@ https://echarts4r.john-coene.com/articles/chart_types.html
 15. Word Cloud: https://echarts4r.john-coene.com/articles/chart_types.html#wordcloud
 16. Liquid Fill: https://echarts4r.john-coene.com/articles/chart_types.html#liquifill
 
-* Stepping through functions
+# Stepping through functions
 I encourage users to step through functions to see what operations are occurring. We should make this easy for others to do so.
 
 ```
