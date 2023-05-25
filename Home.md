@@ -37,7 +37,7 @@ https://echarts4r.john-coene.com/articles/chart_types.html
 # Stepping through functions
 I encourage users to step through functions to see what operations are occurring. We should make this easy for others to do so.
 
-```
+```r
 # Run the below and step through any plotting function to see a step by step version of how it runs. 
 
 # Create data
@@ -49,12 +49,11 @@ library(data.table)
 
 PreAgg = FALSE
 DataReady = FALSE
-PlotEngineType = Engine =  "Echarts" # "Plotly"
+PlotEngineType = Engine =  "Echarts"
 TimeLine = FALSE
 EchartsTheme = "purple-passion"
-GroupVar = NULL# "ARTICLE" # "BRAND" #c("BRAND",'ARTICLE')
-GroupVars = NULL# c("BRAND",'ARTICLE')
-CorrVars = c("CHILLED_Net_Revenue_PerDay","CHILLED_Margin_PerDay","CHILLED_Liters_PerDay","CHILLED_Units_PerDay")
+GroupVar = "Factor_1"
+GroupVars = "Factor_1"
 Method = 'spearman'
 NumLevelsDisplay = 50L
 AggMethod = 'mean'
@@ -116,11 +115,11 @@ Title.YAxis = NULL
 
 
 # BarPlot
-XVar <-  "Customer"#NULL
-GroupVar <- "Brand"#"ARTICLE"
-YVar <- "Daily Margin"
+XVar <-  "Factor_1"
+GroupVar <- "Factor_2"
+YVar <- "IndependentVariable1"
 ZVar <- NULL
-FacetLevels = sort(unique(dt[["Brand"]]))#Levels1 = NULL#dt[, unique(get(GroupVar))][1:9]
+FacetLevels = sort(unique(dt[["Factor_1"]]))
 
 ShowLabels = TRUE
 LabelValues = dt[, list(mean(get(YVar)), .N), by = XVar][order(-V1)][,N]
