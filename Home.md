@@ -23,7 +23,6 @@ https://echarts4r.john-coene.com/articles/chart_types.html
 5. Radial plots: https://echarts4r.john-coene.com/articles/chart_types.html#radial
 6. Sankey: https://echarts4r.john-coene.com/articles/chart_types.html#sankey
 7. Parallel plots: https://echarts4r.john-coene.com/articles/chart_types.html#parallel
-7. Donut plots: https://echarts4r.john-coene.com/articles/chart_types.html#donut
 8. Rosetype: https://echarts4r.john-coene.com/articles/chart_types.html#rosetype
 9. Sunburst: https://echarts4r.john-coene.com/articles/chart_types.html#sunburst
 10. Tree: https://echarts4r.john-coene.com/articles/chart_types.html#tree
@@ -31,5 +30,4 @@ https://echarts4r.john-coene.com/articles/chart_types.html
 12. Calendar: https://echarts4r.john-coene.com/articles/chart_types.html#calendar
 13. Gauge: https://echarts4r.john-coene.com/articles/chart_types.html#gauge
 14. Radar: https://echarts4r.john-coene.com/articles/chart_types.html#radar
-15. Word Cloud: https://echarts4r.john-coene.com/articles/chart_types.html#wordcloud
-16. Liquid Fill: https://echarts4r.john-coene.com/articles/chart_types.html#liquifill
+15. Liquid Fill: https://echarts4r.john-coene.com/articles/chart_types.html#liquifill
